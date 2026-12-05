@@ -1,0 +1,16 @@
+model,test,pred_Negatif,pred_Netral,pred_Positif
+tfidf-char,ind,37.8,24.5,37.8
+tfidf-char,jav,24.2,49.0,26.8
+tfidf-char,sun,30.8,51.7,17.5
+tfidf-char,bug,45.2,52.0,2.8
+tfidf-char,bbc,35.5,49.8,14.8
+indobert,ind,40.2,22.7,37.1
+indobert,jav,56.1,16.6,27.2
+indobert,sun,54.7,30.6,14.7
+indobert,bug,8.4,90.5,1.0
+indobert,bbc,31.9,65.8,2.4
+xlmr,ind,40.0,20.8,39.2
+xlmr,jav,36.9,26.2,36.9
+xlmr,sun,37.5,35.0,27.5
+xlmr,bug,19.2,77.4,3.4
+xlmr,bbc,30.0,67.1,2.9
