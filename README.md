@@ -32,7 +32,7 @@ Each model is evaluated in two scenarios: *in-language* (train and test on the s
 
 ```
 nusalingo/
-├── notebooks/nusalingo.ipynb   # all experiments, in report order
+├── notebook/nusalingo.ipynb   # all experiments, in report order
 ├── results/                    # metrics, significance tests, predictions (CSV)
 ├── figures/                    # figures used in the report
 ├── requirements.txt
