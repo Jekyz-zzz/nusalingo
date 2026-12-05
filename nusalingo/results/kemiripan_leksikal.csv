@@ -1,0 +1,5 @@
+bahasa,jaccard_kata,jaccard_karakter,zs_tfidf_char,zs_indobert,zs_xlmr
+jav,32.6,67.6,61.3,73.6,81.0
+sun,33.0,69.5,52.9,62.6,71.9
+bug,16.5,50.8,38.6,21.3,29.0
+bbc,22.4,56.5,49.6,34.3,30.8
